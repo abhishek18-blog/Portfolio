@@ -322,13 +322,14 @@
         .tool-icon-box {
             display: flex;
             align-items: center;
-            gap: 12px;
-            padding: 12px 16px;
+            gap: 8px;
+            padding: 10px 12px;
             background: var(--bg-surface);
             border: 1px solid var(--border-subtle);
-            border-radius: 16px;
+            border-radius: 14px;
             transition: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
             color: var(--text-primary);
+            min-width: 0;
         }
 
         .tool-icon-box:hover {
@@ -541,10 +542,10 @@
                 <div class="lg:col-span-5">
                     <div class="bento-card static-card aspect-[4/5] relative p-1.5 shadow-2xl">
                         <img src="abhi.jpeg" alt="Abhishek Profile" class="w-full h-full object-cover rounded-[2.2rem]">
-                        <div class="absolute bottom-6 left-6 right-6 z-20"
-                            style="background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 1.4rem; padding: 0.85rem 1.25rem;">
-                            <p class="text-[10px] font-black uppercase tracking-[0.4em] text-white/60">Abhishek Deshmukh</p>
-                            <p class="text-sm font-bold text-white">Aspiring Software Engineer & Data Scientist</p>
+                        <div class="absolute bottom-5 left-5 w-fit max-w-[calc(100%-2.5rem)] z-20"
+                            style="background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 1.25rem; padding: 0.75rem 1.25rem;">
+                            <p class="text-[10px] font-black uppercase tracking-[0.35em] text-white/60">Abhishek Deshmukh</p>
+                            <p class="text-sm font-bold text-white">Aspiring Software Engineer &amp; Designer</p>
                         </div>
                     </div>
                 </div>
@@ -587,54 +588,72 @@
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <!-- Cards with Tilt effect -->
-                    <div class="bento-card p-10 md:p-14 flex flex-col justify-between group reveal">
-                        <div class="space-y-6">
+                    <!-- Card 1: Development -->
+                    <div class="bento-card p-8 lg:p-10 xl:p-12 flex flex-col justify-between group reveal">
+                        <div class="space-y-5">
                             <div class="w-14 h-14 bg-purple-600/10 rounded-2xl flex items-center justify-center text-purple-400">
                                 <i data-lucide="terminal" class="w-7 h-7"></i>
                             </div>
                             <h3 class="text-3xl font-bold" style="color: var(--text-primary);">Development</h3>
-                            <p class="text-lg leading-relaxed" style="color: var(--text-muted);">Clean, object-oriented logic for backend
-                                services and system tools.</p>
+                            <p class="text-lg leading-relaxed" style="color: var(--text-muted);">Full-stack web applications,
+                                RESTful APIs, and clean object-oriented backend systems.</p>
                         </div>
-                        <div class="grid grid-cols-2 gap-4 mt-12">
-                            <div class="tool-icon-box"><i class="devicon-java-plain colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">Java</span></div>
-                            <div class="tool-icon-box"><i class="devicon-javascript-plain colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">JavaScript</span></div>
-                            <div class="tool-icon-box"><i class="devicon-firebase-plain colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">Firebase</span></div>
-                            <div class="tool-icon-box"><i class="devicon-linux-plain colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">Linux</span></div>
-                            <div class="tool-icon-box col-span-2 sm:col-span-1"><i class="devicon-git-plain colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">Git</span></div>
-                        </div>
-                    </div>
-
-                    <div class="bento-card p-10 md:p-14 flex flex-col justify-between group reveal">
-                        <div class="space-y-6">
-                            <div class="w-14 h-14 bg-teal-600/10 rounded-2xl flex items-center justify-center text-teal-400">
-                                <i data-lucide="cpu" class="w-7 h-7"></i>
-                            </div>
-                            <h3 class="text-3xl font-bold" style="color: var(--text-primary);">Embedded Systems</h3>
-                            <p class="text-lg leading-relaxed" style="color: var(--text-muted);">Bridging software with the physical world
-                                using microcontrollers and IoT sensors.</p>
-                        </div>
-                        <div class="grid grid-cols-2 gap-4 mt-12">
-                            <div class="tool-icon-box"><i class="devicon-arduino-plain colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">Arduino</span></div>
-                            <div class="tool-icon-box"><i class="devicon-cplusplus-plain colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">C++</span></div>
-                            <div class="tool-icon-box"><i data-lucide="radio" class="w-4 h-4 text-teal-400"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">Sensors</span></div>
-                            <div class="tool-icon-box"><i data-lucide="circuit-board" class="w-4 h-4 text-teal-400"></i>
-                                <span class="text-xs font-bold uppercase tracking-widest">Circuits</span>
-                            </div>
+                        <div class="grid grid-cols-2 lg:grid-cols-3 gap-2.5 mt-10">
+                            <div class="tool-icon-box"><i class="devicon-react-original colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">React.js</span></div>
+                            <div class="tool-icon-box"><i class="devicon-javascript-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">JavaScript</span></div>
+                            <div class="tool-icon-box"><i class="devicon-tailwindcss-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Tailwind</span></div>
+                            <div class="tool-icon-box"><i class="devicon-nodejs-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Node.js</span></div>
+                            <div class="tool-icon-box"><i class="devicon-express-original text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Express.js</span></div>
+                            <div class="tool-icon-box"><i class="devicon-fastapi-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">FastAPI</span></div>
+                            <div class="tool-icon-box"><i class="devicon-java-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Java</span></div>
+                            <div class="tool-icon-box"><i class="devicon-mongodb-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">MongoDB</span></div>
+                            <div class="tool-icon-box"><i class="devicon-mysql-plain text-sky-400 text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">MySQL</span></div>
                         </div>
                     </div>
 
-                    <div class="bento-card p-10 md:p-14 flex flex-col justify-between group reveal">
-                        <div class="space-y-6">
+                    <!-- Card 2: Cloud & DevOps -->
+                    <div class="bento-card p-8 lg:p-10 xl:p-12 flex flex-col justify-between group reveal">
+                        <div class="space-y-5">
+                            <div class="w-14 h-14 bg-sky-500/10 rounded-2xl flex items-center justify-center text-sky-400">
+                                <i data-lucide="cloud" class="w-7 h-7"></i>
+                            </div>
+                            <h3 class="text-3xl font-bold" style="color: var(--text-primary);">Cloud &amp; DevOps</h3>
+                            <p class="text-lg leading-relaxed" style="color: var(--text-muted);">Serverless event-driven
+                                architectures, containerization, workflow automation, and cloud deployments.</p>
+                        </div>
+                        <div class="grid grid-cols-2 lg:grid-cols-3 gap-2.5 mt-10">
+                            <div class="tool-icon-box"><i class="devicon-googlecloud-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">GCP</span></div>
+                            <div class="tool-icon-box"><i class="devicon-firebase-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Firebase</span></div>
+                            <div class="tool-icon-box"><i class="devicon-docker-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Docker</span></div>
+                            <div class="tool-icon-box"><i class="devicon-linux-plain text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Linux</span></div>
+                            <div class="tool-icon-box"><i class="devicon-git-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Git / GitHub</span></div>
+                            <div class="tool-icon-box"><i class="devicon-terraform-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Terraform</span></div>
+                            <div class="tool-icon-box"><i class="devicon-vercel-original text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Vercel</span></div>
+                            <div class="tool-icon-box"><i data-lucide="server" class="w-4 h-4 text-sky-400 shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Render</span></div>
+                            <div class="tool-icon-box"><i data-lucide="workflow" class="w-4 h-4 text-orange-400 shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">n8n</span></div>
+                        </div>
+                    </div>
+
+                    <div class="bento-card p-8 lg:p-10 xl:p-12 flex flex-col justify-between group reveal">
+                        <div class="space-y-5">
                             <div class="w-14 h-14 bg-pink-500/10 rounded-2xl flex items-center justify-center text-pink-500">
                                 <i data-lucide="palette" class="w-7 h-7"></i>
                             </div>
@@ -642,43 +661,40 @@
                             <p class="text-lg leading-relaxed" style="color: var(--text-muted);">Hi-fi prototypes in Figma focused on
                                 consistency and high-fidelity visual language.</p>
                         </div>
-                        <div class="grid grid-cols-2 gap-4 mt-12">
-                            <div class="tool-icon-box"><i class="devicon-figma-plain colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">Figma</span></div>
-                            <div class="tool-icon-box"><i class="devicon-canva-original colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">Canva</span></div>
-                            <div class="tool-icon-box"><i class="devicon-html5-plain colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">HTML5</span></div>
-                            <div class="tool-icon-box"><i class="devicon-css3-plain colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">CSS3</span></div>
+                        <div class="grid grid-cols-2 gap-2.5 mt-10">
+                            <div class="tool-icon-box"><i class="devicon-figma-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Figma</span></div>
+                            <div class="tool-icon-box"><i class="devicon-canva-original colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Canva</span></div>
+                            <div class="tool-icon-box"><i class="devicon-html5-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">HTML5</span></div>
+                            <div class="tool-icon-box"><i class="devicon-css3-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">CSS3</span></div>
                         </div>
                     </div>
 
                     <!-- Card 4: Data Science -->
-                    <div class="bento-card p-10 md:p-14 flex flex-col justify-between group reveal">
-                        <div class="space-y-6">
+                    <div class="bento-card p-8 lg:p-10 xl:p-12 flex flex-col justify-between group reveal">
+                        <div class="space-y-5">
                             <div class="w-14 h-14 bg-blue-500/10 rounded-2xl flex items-center justify-center text-blue-500">
                                 <i data-lucide="brain" class="w-7 h-7"></i>
                             </div>
                             <h3 class="text-3xl font-bold" style="color: var(--text-primary);">Data Science</h3>
                             <p class="text-lg leading-relaxed" style="color: var(--text-muted);">Building AI-powered applications, machine learning models, and analyzing data using modern Python libraries.</p>
                         </div>
-                        <div class="grid grid-cols-2 gap-4 mt-12">
-                            <div class="tool-icon-box"><i class="devicon-python-plain colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">Python</span></div>
-                            <div class="tool-icon-box"><i class="devicon-pandas-plain colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">Pandas</span></div>
-                            <div class="tool-icon-box"><i class="devicon-mysql-plain colored text-xl"></i> <span
-                                    class="text-xs font-bold uppercase tracking-widest">SQL</span></div>
-                            <div class="tool-icon-box"><i data-lucide="pie-chart" class="w-4 h-4 text-blue-400"></i>
-                                <span class="text-xs font-bold uppercase tracking-widest">Charts</span>
-                            </div>
-                            <div class="tool-icon-box"><i data-lucide="cpu" class="w-4 h-4 text-pink-400"></i>
-                                <span class="text-[9px] font-bold uppercase tracking-widest">Machine Learning</span>
-                            </div>
-                            <div class="tool-icon-box"><i data-lucide="network" class="w-4 h-4 text-purple-400"></i>
-                                <span class="text-[9px] font-bold uppercase tracking-widest">LangChain/Graph</span>
-                            </div>
+                        <div class="grid grid-cols-2 lg:grid-cols-3 gap-2.5 mt-10">
+                            <div class="tool-icon-box"><i class="devicon-python-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Python</span></div>
+                            <div class="tool-icon-box"><i class="devicon-pandas-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Pandas</span></div>
+                            <div class="tool-icon-box"><i class="devicon-pytorch-plain colored text-base shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">PyTorch</span></div>
+                            <div class="tool-icon-box"><i data-lucide="cpu" class="w-4 h-4 text-pink-400 shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">ML / AI</span></div>
+                            <div class="tool-icon-box"><i data-lucide="network" class="w-4 h-4 text-purple-400 shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">LangGraph</span></div>
+                            <div class="tool-icon-box"><i data-lucide="brain-circuit" class="w-4 h-4 text-blue-400 shrink-0"></i> <span
+                                    class="text-[10px] font-bold uppercase tracking-wider truncate">Ollama / LLM</span></div>
                         </div>
                     </div>
                 </div>
@@ -718,14 +734,14 @@
                         data-category="cloud">
                         <div class="lg:col-span-7 order-1 lg:order-1">
                             <div class="bento-card aspect-video group overflow-hidden border-sky-500/20 shadow-[0_0_80px_rgba(66,133,244,0.12)]">
-                                <img src="coldchain.svg"
+                                <img src="cold-chain.png"
                                     alt="ColdChain Fleet Serverless GCP Architecture"
                                     class="w-full h-full object-cover transition-all duration-1000 group-hover:scale-105">
                             </div>
                         </div>
                         <div class="lg:col-span-5 space-y-8 order-2 lg:order-2 text-left">
                             <span class="text-sky-500 font-black text-xs uppercase tracking-[0.5em]">Cloud Computing</span>
-                            <h3 class="text-4xl md:text-5xl font-bold tracking-tighter italic" style="color: var(--text-primary);">ColdChain Fleet</h3>
+                            <h3 class="text-4xl md:text-5xl font-bold tracking-tighter italic" style="color: var(--text-primary);">ARCTIC</h3>
                             <p class="text-xl leading-relaxed" style="color: var(--text-secondary);">
                                 A 100% serverless, cloud-native IoT telemetry and cold-chain fleet monitoring platform on
                                 Google Cloud Platform. Tracks 16 refrigerated trucks in real time via Cloud Pub/Sub,
@@ -944,7 +960,7 @@
                         </div>
                         <div class="lg:col-span-5 space-y-8 text-left">
                             <span class="text-cyan-400 font-black text-xs uppercase tracking-[0.5em]">IOT & Embedded Systems</span>
-                            <h3 class="text-4xl md:text-5xl font-bold tracking-tighter italic" style="color: var(--text-primary);">Smart AquaFeeder</h3>
+                            <h3 class="text-4xl md:text-5xl font-bold tracking-tighter italic" style="color: var(--text-primary);">Smart FishFeeder</h3>
                             <p class="text-xl leading-relaxed" style="color: var(--text-secondary);">
                                 An end-to-end IoT smart fish feeder — custom ESP8266 firmware drives a 360° servo dispenser with VL53L0X laser-level sensing, synced via Firebase to a React Native app for real-time telemetry, offline-resilient NTP schedules, remote manual control, and dynamic consumption analytics with automated refill alerts.
                             </p>
@@ -1068,6 +1084,38 @@
                         </div>
                     </div>
                 </div>
+
+                <!-- Converge 2.0 Newspaper Coverage -->
+                <div class="bento-card static-card rounded-[2rem] p-5 md:p-6 reveal border border-[#30d158]/30 shadow-[0_0_50px_rgba(48,209,88,0.07)]">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+                        <div class="lg:col-span-7">
+                            <button type="button"
+                                onclick="openImageModal('converge_news.jpg', 'Converge 2.0 Newspaper Coverage — Chief Minister Dr. Pramod Sawant reviewing student project at Raj Bhavan')"
+                                class="group relative block w-full rounded-2xl overflow-hidden aspect-[720/318] border border-[#30d158]/25 bg-[#f7f4e9] cursor-zoom-in focus:outline-none focus:ring-2 focus:ring-[#30d158]"
+                                aria-label="Expand Converge 2.0 newspaper clipping">
+                                <img src="converge_news.jpg"
+                                    alt="Newspaper coverage of Converge 2.0 at Donapaula featuring Chief Minister Dr. Pramod Sawant inspecting the student AquaFeeder project"
+                                    class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.015]">
+                                <span class="absolute bottom-3 right-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-black/75 text-white text-[10px] font-bold uppercase tracking-wider backdrop-blur-md opacity-90 group-hover:opacity-100 transition-opacity">
+                                    <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-[#30d158]"></i>
+                                    <span>View Full Clipping</span>
+                                </span>
+                            </button>
+                        </div>
+                        <div class="lg:col-span-5 space-y-3 text-left">
+                            <span class="text-[#30d158] font-black text-[10px] uppercase tracking-[0.4em]">Press &amp; Media • Converge 2.0</span>
+                            <h3 class="text-2xl md:text-3xl font-bold tracking-tight italic" style="color: var(--text-primary);">Featured in Press — Converge 2.0</h3>
+                            <p class="text-sm md:text-base leading-relaxed" style="color: var(--text-secondary);">
+                                Local newspaper coverage of our presentation at the <b>Converge 2.0</b> Academia-Industry Summit at Donapaula, where Goa Chief Minister <b>Dr. Pramod Sawant</b> reviewed our project.
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-1">
+                                <div class="tech-tag"><i data-lucide="newspaper" class="w-4 h-4 text-[#30d158]"></i><span>Press Feature</span></div>
+                                <div class="tech-tag"><i data-lucide="award" class="w-4 h-4 text-[#30d158]"></i><span>Dr. Pramod Sawant</span></div>
+                                <div class="tech-tag"><i data-lucide="cpu" class="w-4 h-4 text-[#30d158]"></i><span>AquaFeeder</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -1145,6 +1193,22 @@
                     <source src="" type="video/mp4">
                 </video>
             </div>
+        </div>
+    </div>
+
+    <!-- Image Lightbox Modal -->
+    <div id="image-modal" role="dialog" aria-modal="true" aria-labelledby="image-modal-caption"
+        onclick="if (event.target === this) closeImageModal()"
+        class="fixed inset-0 z-[300] flex items-center justify-center bg-black/95 backdrop-blur-2xl hidden opacity-0 transition-opacity duration-300 p-4 md:p-8">
+        <div class="relative w-full max-w-5xl flex flex-col items-center gap-4">
+            <button type="button" onclick="closeImageModal()" aria-label="Close image preview"
+                class="self-end text-white/70 hover:text-white transition-colors cursor-pointer p-2 rounded-full bg-white/10 hover:bg-white/20">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div class="w-full rounded-2xl overflow-hidden border border-white/15 bg-[#f7f4e9] shadow-2xl">
+                <img id="modal-image-viewer" src="" alt="" class="w-full max-h-[80vh] object-contain mx-auto">
+            </div>
+            <p id="image-modal-caption" class="text-xs md:text-sm text-white/75 text-center font-medium"></p>
         </div>
     </div>
 
@@ -1319,6 +1383,33 @@
                 videoPlayer.src = '';
             }, 500);
         }
+
+        // Image Lightbox Modal Logic
+        const imageModal = document.getElementById('image-modal');
+        const imageViewer = document.getElementById('modal-image-viewer');
+        const imageCaption = document.getElementById('image-modal-caption');
+        function openImageModal(src, caption) {
+            imageViewer.src = src;
+            imageViewer.alt = caption || '';
+            imageCaption.textContent = caption || '';
+            imageModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            setTimeout(() => imageModal.classList.add('opacity-100'), 10);
+            lucide.createIcons();
+        }
+        function closeImageModal() {
+            imageModal.classList.remove('opacity-100');
+            setTimeout(() => {
+                imageModal.classList.add('hidden');
+                imageViewer.src = '';
+                document.body.style.overflow = '';
+            }, 300);
+        }
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && imageModal && !imageModal.classList.contains('hidden')) {
+                closeImageModal();
+            }
+        });
 
         // Parallax depth effect for cards (Excluding static-card)
         document.querySelectorAll('.bento-card:not(.static-card)').forEach(card => {
